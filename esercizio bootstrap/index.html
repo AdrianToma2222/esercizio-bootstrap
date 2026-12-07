@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>I miei album preferiti</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg bg-white shadow-sm sticky-top">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="#">Album</a>
+        <button
+                class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#mainNavbar"
+                aria-controls="mainNavbar"
+                aria-expanded="false"
+                aria-label="Apri navigazione"
+        >
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNavbar">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="#preferiti">Album preferiti</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#album-focus">Album in evidenza</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<main class="py-5">
+    <section id="preferiti" class="container mb-5">
+        <div class="mb-4 pt-3">
+            <h1 class="display-5 fw-bold mb-1">Album preferiti</h1>
+        </div>
+
+        <div class="row row-cols-2 row-cols-md-3 row-cols-xl-4 g-4">
+            <!-- card 1 -->
+            <div class="col">
+                <article class="card h-100 album-card">
+                    <img src="assets/album1.png" class="card-img-top album-cover"
+                         alt="Copertina di 17 di XXXTentacion">
+                    <div class="card-body d-flex flex-column">
+                        <span class="badge rounded-pill bg-success-subtle text-success-emphasis align-self-start mb-2">Emo rap</span>
+                        <h3 class="h6 card-title mb-0">17</h3>
+                        <p class="card-text small text-body-secondary mb-3">XXXTentacion</p>
+                        <div class="mt-auto small text-body-secondary d-flex gap-3">
+                            <span>21:54</span>
+                            <span>11 brani</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <!-- card 2 -->
+            <div class="col">
+                <article class="card h-100 album-card">
+                    <img src="assets/TheBiggerArtist.jpg" class="card-img-top album-cover"
+                         alt="Copertina di The Bigger Artist di A Boogie Wit da Hoodie">
+                    <div class="card-body d-flex flex-column">
+                        <span class="badge rounded-pill bg-success-subtle text-success-emphasis align-self-start mb-2">Hip hop</span>
+                        <h3 class="h6 card-title mb-0">The Bigger Artist</h3>
+                        <p class="card-text small text-body-secondary mb-3">A Boogie Wit da Hoodie</p>
+                        <div class="mt-auto small text-body-secondary d-flex gap-3">
+                            <span>51:41</span>
+                            <span>15 brani</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <!-- card 3 -->
+            <div class="col">
+                <article class="card h-100 album-card">
+                    <img src="assets/Alatprom.jpg" class="card-img-top album-cover"
+                         alt="Copertina di Alone at the Prom di Tory Lanez">
+                    <div class="card-body d-flex flex-column">
+                        <span class="badge rounded-pill bg-success-subtle text-success-emphasis align-self-start mb-2">R&amp;B</span>
+                        <h3 class="h6 card-title mb-0">Alone At The Prom</h3>
+                        <p class="card-text small text-body-secondary mb-3">Tory Lanez</p>
+                        <div class="mt-auto small text-body-secondary d-flex gap-3">
+                            <span>70:21</span>
+                            <span>22 brani</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <!-- card 4 -->
+            <div class="col">
+                <article class="card h-100 album-card">
+                    <img src="assets/dominic.png" class="card-img-top album-cover"
+                         alt="Copertina di Don't Forget About Me, Demos di Dominic Fike">
+                    <div class="card-body d-flex flex-column">
+                        <span class="badge rounded-pill bg-success-subtle text-success-emphasis align-self-start mb-2">Alternative</span>
+                        <h3 class="h6 card-title mb-0">Don't Forget About Me, Demos</h3>
+                        <p class="card-text small text-body-secondary mb-3">Dominic Fike</p>
+                        <div class="mt-auto small text-body-secondary d-flex gap-3">
+                            <span>17:00</span>
+                            <span>8 brani</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <!-- card 5 -->
+            <div class="col">
+                <article class="card h-100 album-card">
+                    <img src="assets/grad.jpg" class="card-img-top album-cover"
+                         alt="Copertina di Graduation di Kanye West">
+                    <div class="card-body d-flex flex-column">
+                        <span class="badge rounded-pill bg-success-subtle text-success-emphasis align-self-start mb-2">Hip hop</span>
+                        <h3 class="h6 card-title mb-0">Graduation</h3>
+                        <p class="card-text small text-body-secondary mb-3">Kanye West</p>
+                        <div class="mt-auto small text-body-secondary d-flex gap-3">
+                            <span>54:29</span>
+                            <span>14 brani</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <!-- card 6 -->
+            <div class="col">
+                <article class="card h-100 album-card">
+                    <img src="assets/after.jpg" class="card-img-top album-cover"
+                         alt="Copertina di After Hours di The Weeknd">
+                    <div class="card-body d-flex flex-column">
+                        <span class="badge rounded-pill bg-success-subtle text-success-emphasis align-self-start mb-2">R&amp;B</span>
+                        <h3 class="h6 card-title mb-0">After Hours</h3>
+                        <p class="card-text small text-body-secondary mb-3">The Weeknd</p>
+                        <div class="mt-auto small text-body-secondary d-flex gap-3">
+                            <span>56:12</span>
+                            <span>14 brani</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <!-- card 7 -->
+            <div class="col">
+                <article class="card h-100 album-card">
+                    <img src="assets/Goodbye_Good_Riddance_Album_Cover.jpg" class="card-img-top album-cover"
+                         alt="Copertina di Goodbye &amp; Good Riddance di Juice WRLD">
+                    <div class="card-body d-flex flex-column">
+                        <span class="badge rounded-pill bg-success-subtle text-success-emphasis align-self-start mb-2">Emo rap</span>
+                        <h3 class="h6 card-title mb-0">Goodbye &amp; Good Riddance</h3>
+                        <p class="card-text small text-body-secondary mb-3">Juice WRLD</p>
+                        <div class="mt-auto small text-body-secondary d-flex gap-3">
+                            <span>47:20</span>
+                            <span>17 brani</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <!-- card 8 -->
+            <div class="col">
+                <article class="card h-100 album-card">
+                    <img src="assets/Arctic_Monkeys_-_AM.png" class="card-img-top album-cover"
+                         alt="Copertina di AM degli Arctic Monkeys">
+                    <div class="card-body d-flex flex-column">
+                        <span class="badge rounded-pill bg-success-subtle text-success-emphasis align-self-start mb-2">Indie rock</span>
+                        <h3 class="h6 card-title mb-0">AM</h3>
+                        <p class="card-text small text-body-secondary mb-3">Arctic Monkeys</p>
+                        <div class="mt-auto small text-body-secondary d-flex gap-3">
+                            <span>41:38</span>
+                            <span>12 brani</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="album-focus" class="container">
+        <h2 class="h2 mb-4">Album Migliore</h2>
+
+        <div class="featured-box p-3 p-md-4">
+            <div class="row g-4 align-items-center">
+                <!-- Copertina -->
+                <div class="col-12 col-md-4">
+                    <img
+                            src="assets/album1.png"
+                            class="img-fluid rounded-4 shadow w-100"
+                            alt="Copertina grande di 17 di XXXTentacion"
+                    />
+                </div>
+
+                <!-- Dettagli -->
+                <div class="col-12 col-md-8">
+                    <span class="badge rounded-pill text-bg-dark px-3 py-2 me-2">Emo rap / Lo-fi</span>
+                    <span class="badge rounded-pill text-bg-light border px-3 py-2">21:54 · 11 brani</span>
+
+                    <h3 class="display-5 fw-bold mt-3 mb-0">17</h3>
+                    <p class="fs-5 text-body-secondary mb-4">XXXTentacion</p>
+
+                    <h4 class="h6 text-uppercase text-body-secondary mb-2">Tracce dell'album</h4>
+
+                    <ol class="list-group list-group-numbered list-group-flush track-list">
+                        <li class="list-group-item">The Explanation</li>
+                        <li class="list-group-item">Jocelyn Flores</li>
+                        <li class="list-group-item">Depression &amp; Obsession</li>
+                        <li class="list-group-item">Everybody Dies in Their Nightmares</li>
+                        <li class="list-group-item">Revenge</li>
+                        <li class="list-group-item">Save Me</li>
+                        <li class="list-group-item">Dead Inside (Interlude)</li>
+                        <li class="list-group-item">Fuck Love (feat. Trippie Redd)</li>
+                        <li class="list-group-item">Carry On</li>
+                        <li class="list-group-item">Orlando</li>
+                        <li class="list-group-item">Ayala (Outro)</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
